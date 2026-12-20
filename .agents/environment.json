@@ -1,0 +1,3 @@
+{
+  "install": "./gradlew :patches:test :patches:buildAndroid :extensions:shared:library:lintDebug --no-daemon"
+}

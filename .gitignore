@@ -69,7 +69,8 @@ outputs/
 !.env.example
 
 # Local assistant state and generated working notes
-.agents/
+.agents/*
+!.agents/environment.json
 .codex/
 .claude/
 .cursor/
